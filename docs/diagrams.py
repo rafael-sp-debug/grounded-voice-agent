@@ -46,7 +46,10 @@ class Svg:
         """Colour key: one swatch (same fill + edge as the boxes) per meaning; kind 'dashed' = optional."""
         self.text(x, y + 4, title, size=12, weight=700)
         x += 8 * len(title) + 8
+        x_start = x
         for kind, label in items:
+            if x + 26 + 6.6 * len(label) > self.w - 16:   # wrap instead of running off the edge
+                x, y = x_start, y + 26
             if kind == "dashed":
                 self.parts.append(f"<rect x='{x}' y='{y - 9}' width='18' height='16' rx='4' fill='#ffffff' "
                                   f"stroke='{MUTED}' stroke-width='1.6' stroke-dasharray='4 3'/>")
@@ -83,7 +86,7 @@ class Svg:
 
 
 def architecture():
-    s = Svg(1040, 850, "System architecture")
+    s = Svg(1040, 872, "System architecture")
     # context layer
     s.box(300, 60, 320, 104, "Context builder  (context.py)",
           ["persona + embodiment", "pinned facts + tool protocol", "-> system instruction"], "ctx")
