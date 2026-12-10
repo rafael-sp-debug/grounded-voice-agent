@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and local config
+.env
+*.key
+
+# Runtime data
+.cache/
+runtime/
+*.pkl
+*.jsonl
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+

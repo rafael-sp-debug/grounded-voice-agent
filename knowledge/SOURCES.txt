@@ -1,0 +1,9 @@
+Sample knowledge base.
+
+planets.md, dwarf_planets_and_small_bodies.md and missions.md summarise public facts
+published by NASA Science (https://science.nasa.gov/solar-system/ and mission pages).
+NASA material is generally not subject to copyright in the United States
+(https://www.nasa.gov/nasa-brand-center/images-and-media/). Moon counts change as new
+discoveries are confirmed; check the source for current figures.
+
+venue_info.md describes a fictional venue written for this example.

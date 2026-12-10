@@ -1,0 +1,7 @@
+numpy<2
+requests
+sentence-transformers>=3.0   # optional: dense retrieval (falls back to TF-IDF without it)
+pyaudio                      # voice mode only
+# provider SDKs - install the one you use
+google-genai>=1.40           # gemini-live
+websockets>=13               # openai-realtime
