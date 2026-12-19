@@ -25,7 +25,7 @@ developed and tested independently.
 ![OpenAI compatible](https://img.shields.io/badge/OpenAI--compatible-any_endpoint-412991)
 ![Sentence Transformers](https://img.shields.io/badge/Sentence--Transformers-MiniLM-FF6F00)
 ![MuJoCo](https://img.shields.io/badge/MuJoCo-Simulation-0B5FFF)
-![License](https://img.shields.io/badge/License-MIT-blue)
+![License](https://img.shields.io/badge/License-Apache_2.0-blue)
 
 ---
 
@@ -509,5 +509,5 @@ grounded-voice-agent/
 
 ## License
 
-MIT. See [LICENSE](LICENSE). Simulation models keep their own licenses — see
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Simulation models keep their own licenses — see
 [docs/media/CREDITS.md](docs/media/CREDITS.md).
